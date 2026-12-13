@@ -1,0 +1,10 @@
+# Arquivos locais que não pertencem à publicação
+/backups/
+/temp/
+/privado/
+/_atualizacao_*/
+/Viagem_Revisao_*/
+*.zip
+Thumbs.db
+Desktop.ini
+.DS_Store
